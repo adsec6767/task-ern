@@ -1,0 +1,13 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1796127682067,
+      "tag": "0000_superb_squadron_sinister",
+      "breakpoints": true
+    }
+  ]
+}
